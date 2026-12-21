@@ -1,0 +1,11 @@
+﻿{
+ "manifest_version":3,"minimum_chrome_version":"116","name":"净屏 · 视频柔焦","version":"1.0.2",
+ "description":"仅在主动开启的网页中，本地识别视频里的广告文字，用羽化毛玻璃遮挡。",
+ "permissions":["activeTab","scripting","storage","offscreen"],
+ "action":{"default_title":"净屏","default_popup":"panel.html"},
+ "background":{"service_worker":"worker.js"},
+ "icons":{"16":"16.png","48":"48.png","128":"128.png"},
+ "content_security_policy":{"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"}
+}
+
+

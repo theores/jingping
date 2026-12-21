@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;width:344px;background:#f3f6f6;color:#183335;font:13px/1.6 "Microsoft YaHei UI",sans-serif;padding:18px}header,label,section{display:flex;align-items:center;justify-content:space-between}header{margin-bottom:14px}strong{font-size:19px;letter-spacing:2px}img{vertical-align:middle;margin-right:9px}small{color:#527072;font-size:12px}section{background:#e0eeeb;color:#066d61;border-radius:12px;padding:12px;gap:8px;margin-bottom:13px;min-height:68px}#info{font-size:12px;overflow-wrap:anywhere}button{background:#006c62;color:white;font:inherit;font-weight:bold;border:0;border-radius:9px;padding:10px 15px;cursor:pointer;white-space:nowrap}button:hover{background:#035149}button:disabled{opacity:.6}main{background:white;padding:15px;border-radius:14px;border:1px solid #e0e9e8}output{color:#00776c;font-weight:600;font-variant-numeric:tabular-nums}input{margin:5px 0 13px;width:100%;accent-color:#00776c}textarea{font:12px/1.7 inherit;font-family:inherit;width:100%;resize:vertical;min-height:80px;background:#f7f9fa;border:1px solid #dbe6e5;border-radius:8px;padding:7px;color:#304b4e;margin-top:6px}footer{margin:12px 3px 0;color:#536b70;font-size:12px}#reset{background:none;color:#00776c;padding:0;font-size:12px}#info.err{color:#a63210}
+</style>
+<header><strong><img src="48.png" width="28">净屏</strong><small>当前标签页 · 本地识别</small></header>
+<section><span id="info" role="status">准备就绪</span><button id="power" disabled>开始净屏</button></section>
+<main><div id="dials"></div><label for="keys">敏感词 <button id="reset">恢复默认词表</button></label>
+<textarea id="keys" rows="4" spellcheck="false"></textarea><small>用空格或换行分隔，修改自动保存</small></main>
+<footer>只处理视频画面。关闭面板后继续运行，刷新或跳转页面后需重新开启。直播前请先试录。</footer>
+<script src="panel.js"></script></html>
